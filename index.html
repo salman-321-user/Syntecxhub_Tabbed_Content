@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Volt - Interactive Specs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="product-card">
+    <div class="tabs-container">
+        <div class="tab-indicator"></div>
+        
+        <button class="tab-btn active" onclick="openTab(event, 'overview')">Overview</button>
+        <button class="tab-btn" onclick="openTab(event, 'specs')">Specs</button>
+        <button class="tab-btn" onclick="openTab(event, 'contact')">Pre-Order</button>
+    </div>
+
+    <div class="content-container">
+        <div id="overview" class="tab-content active">
+            <h2>Apex Volt Series</h2>
+            <p>Experience the pinnacle of electric engineering. 0-100 km/h in 2.1 seconds with a whisper-quiet liquid-cooled motor.</p>
+            <div class="stats">
+                <span><strong>200hp</strong> Power</span>
+                <span><strong>400km</strong> Range</span>
+            </div>
+        </div>
+
+        <div id="specs" class="tab-content">
+            <h2>Technical Specs</h2>
+            <ul>
+                <li><strong>Battery:</strong> 25kWh Lithium-Ion</li>
+                <li><strong>Top Speed:</strong> 320 km/h</li>
+                <li><strong>Weight:</strong> 190kg Carbon Fiber Frame</li>
+            </ul>
+        </div>
+
+        <div id="contact" class="tab-content">
+            <h2>Secure Your Unit</h2>
+            <p>Limited production of 500 units worldwide. Leave your details to join the priority list.</p>
+            <button class="cta-button">Join the Waitlist</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
